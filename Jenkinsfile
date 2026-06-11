@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/yourusername/PlaywrightAIAutomation.git'
+                url: 'https://github.com/Raviyadav2580/PlaywrightAIAutomation.git'
             }
         }
 
